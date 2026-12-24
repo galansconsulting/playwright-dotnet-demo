@@ -1,0 +1,24 @@
+{
+  "name": "playwright-dotnet-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo Playwright suite (UI and API) for the open-source eShopOnWeb ASP.NET Core sample.",
+  "license": "UNLICENSED",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "app:setup": "node scripts/setup-app.mjs",
+    "test": "playwright test",
+    "test:ui": "playwright test --project=ui",
+    "test:api": "playwright test --project=api",
+    "typecheck": "tsc --noEmit",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/node": "22.20.8",
+    "typescript": "7.1.2"
+  }
+}

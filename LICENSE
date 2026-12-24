@@ -1,0 +1,11 @@
+Copyright (c) 2026 GALANS CONSULTING. All rights reserved.
+
+This repository is published so that you can read the code and run it to
+evaluate our work. No other permission is granted. You may not copy, modify,
+distribute, sell or reuse this code, in whole or in part, without prior written
+permission from GALANS CONSULTING, except where the law or the GitHub Terms of
+Service allow it.
+
+Third-party software keeps its own license. eShopOnWeb (MIT) and the npm
+packages are not included in this repository. They are downloaded from their own
+sources when you set the project up.
