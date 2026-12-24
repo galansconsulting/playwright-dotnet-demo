@@ -1,5 +1,7 @@
 # Playwright demo suite for an ASP.NET Core application
 
+[![Playwright tests](https://github.com/galansconsulting/playwright-dotnet-demo/actions/workflows/playwright.yml/badge.svg)](https://github.com/galansconsulting/playwright-dotnet-demo/actions/workflows/playwright.yml)
+
 A small UI and API test suite written with Playwright and TypeScript, by [GALANS CONSULTING](https://www.galansconsulting.com).
 
 > **This is a demo, not client work.** The application under test is [eShopOnWeb](https://github.com/NimblePros/eShopOnWeb), a public ASP.NET Core sample maintained by NimblePros under the MIT license. We did not build it and we are not affiliated with its authors. eShopOnWeb has its own .NET tests; this suite is separate and does not reuse them.
